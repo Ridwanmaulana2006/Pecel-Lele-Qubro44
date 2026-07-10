@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Qubro 44 - Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed-dim": "#8bd6b6",
+                      "inverse-primary": "#8bd6b6",
+                      "on-primary-container": "#8bd6b7",
+                      "surface-container-highest": "#d8e3fb",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed-dim": "#b9c7df",
+                      "primary-container": "#065f46",
+                      "on-secondary-fixed": "#0d1c2e",
+                      "tertiary-fixed-dim": "#c4c7c9",
+                      "surface-tint": "#1b6b51",
+                      "inverse-on-surface": "#ecf1ff",
+                      "primary-fixed": "#a6f2d1",
+                      "on-surface": "#111c2d",
+                      "on-background": "#111c2d",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-low": "#f0f3ff",
+                      "on-error": "#ffffff",
+                      "secondary": "#515f74",
+                      "error-container": "#ffdad6",
+                      "error": "#ba1a1a",
+                      "surface-bright": "#f9f9ff",
+                      "surface-container": "#e7eeff",
+                      "surface": "#f9f9ff",
+                      "surface-variant": "#d8e3fb",
+                      "inverse-surface": "#263143",
+                      "on-tertiary-fixed": "#191c1e",
+                      "secondary-container": "#d5e3fc",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-container": "#c5c8ca",
+                      "surface-dim": "#cfdaf2",
+                      "outline": "#6f7973",
+                      "tertiary-fixed": "#e0e3e5",
+                      "tertiary-container": "#505456",
+                      "on-primary-fixed-variant": "#00513b",
+                      "primary": "#004532",
+                      "tertiary": "#393d3f",
+                      "outline-variant": "#bec9c2",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-high": "#dee8ff",
+                      "background": "#f9f9ff",
+                      "on-surface-variant": "#3f4944",
+                      "on-primary": "#ffffff",
+                      "on-secondary-container": "#57657a",
+                      "on-primary-fixed": "#002116",
+                      "secondary-fixed": "#d5e3fc",
+                      "on-secondary-fixed-variant": "#3a485b",
+                      "on-tertiary-fixed-variant": "#444749"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1440px",
+                      "margin-mobile": "16px",
+                      "margin-desktop": "40px",
+                      "gutter": "24px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Outfit"
+                      ],
+                      "headline-md": [
+                              "Outfit"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Outfit"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Outfit"
+                      ]
+              },
+              "fontSize": {
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "14px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid #E2E8F0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02), 0 10px 20px rgba(0,0,0,0.04), 0 20px 40px rgba(0,0,0,0.04);
+        }
+        .bar-chart-bar {
+            transition: height 1s ease-out;
+            border-radius: 4px 4px 0 0;
+            background: linear-gradient(to top, var(--tw-colors-primary-container), var(--tw-colors-primary-fixed-dim));
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md font-body-md antialiased overflow-hidden flex h-screen w-screen">
+<!-- SideNavBar -->
+<aside class="bg-surface-container-lowest dark:bg-inverse-surface fixed left-0 top-0 h-full w-[280px] border-r border-outline-variant dark:border-outline shadow-md z-20 flex flex-col hidden md:flex">
+<div class="flex flex-col h-full py-6 px-4">
+<!-- Header -->
+<div class="flex items-center gap-4 mb-10 px-4">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary font-bold text-xl" data-icon="restaurant_menu">restaurant_menu</span>
+</div>
+<div>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">Qubro 44</h1>
+<p class="font-label-sm text-label-sm text-secondary">Inventory Management</p>
+</div>
+</div>
+<!-- Navigation -->
+<nav class="flex-1 flex flex-col gap-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-primary dark:text-primary-fixed-dim font-bold border-r-4 border-primary dark:border-primary-fixed-dim bg-secondary-container/20" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-body-sm text-body-sm">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-secondary dark:text-on-secondary-fixed-variant hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed/10 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+<span class="font-body-sm text-body-sm">Stok Bahan Baku</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-secondary dark:text-on-secondary-fixed-variant hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed/10 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-body-sm text-body-sm">Riwayat Pergerakan</span>
+</a>
+</nav>
+<!-- Footer Nav -->
+<div class="mt-auto flex flex-col gap-2 pt-6 border-t border-outline-variant/30">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-secondary dark:text-on-secondary-fixed-variant hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed/10 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span class="font-body-sm text-body-sm">Admin Profile</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-secondary dark:text-on-secondary-fixed-variant hover:bg-secondary-container/50 dark:hover:bg-secondary-fixed/10 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-body-sm text-body-sm">Logout</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col h-full overflow-hidden w-full md:ml-[280px]">
+<!-- TopNavBar -->
+<header class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md border-b border-outline-variant dark:border-outline shadow-sm z-10 sticky top-0 hidden md:flex">
+<div class="flex justify-between items-center px-8 py-4 w-full">
+<div class="flex-1">
+<!-- Space for search if needed -->
+</div>
+<div class="flex items-center gap-4">
+<div class="relative w-64">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary text-sm" data-icon="search">search</span>
+<input class="w-full pl-9 pr-4 py-2 bg-surface-container-lowest border border-outline-variant rounded-full font-body-sm text-body-sm focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" placeholder="Search inventory..." type="text"/>
+</div>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-secondary hover:text-primary dark:hover:text-primary-fixed-dim hover:bg-surface-variant/50 transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-secondary hover:text-primary dark:hover:text-primary-fixed-dim hover:bg-surface-variant/50 transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-md text-label-md ml-2 cursor-pointer">
+                        A
+                    </div>
+</div>
+</div>
+</header>
+<!-- Scrollable Content Canvas -->
+<div class="flex-1 overflow-y-auto p-gutter lg:p-margin-desktop bg-[radial-gradient(ellipse_at_top_right,_var(--tw-colors-surface-container-high)_0%,_transparent_50%)]">
+<div class="max-w-container-max mx-auto space-y-8 pb-20">
+<!-- Welcome Header -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
+<div>
+<h2 class="font-display-lg text-display-lg text-primary tracking-tight">Overview</h2>
+<p class="font-body-lg text-body-lg text-secondary mt-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="today">today</span>
+<span id="current-date">Loading date...</span>
+</p>
+</div>
+<div class="flex gap-3">
+<button class="px-4 py-2 rounded-lg border border-outline-variant text-secondary font-label-md text-label-md hover:bg-surface-variant/50 transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="download">download</span>
+                             Export
+                        </button>
+<button class="px-4 py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary/90 shadow-sm transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                             Input Stok
+                        </button>
+</div>
+</div>
+<!-- Bento Grid / Metric Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1: Total Macam -->
+<div class="glass-card rounded-xl p-6 relative overflow-hidden group">
+<div class="absolute -right-6 -top-6 w-32 h-32 bg-primary/5 rounded-full blur-2xl group-hover:bg-primary/10 transition-colors"></div>
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="category" data-weight="fill">category</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-highest text-primary text-xs font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[10px]" data-icon="trending_up">trending_up</span> +2 New
+                            </span>
+</div>
+<div>
+<p class="font-body-sm text-body-sm text-secondary mb-1">Total Macam Bahan Baku</p>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">24</h3>
+</div>
+</div>
+<!-- Card 2: Total Pergerakan -->
+<div class="glass-card rounded-xl p-6 relative overflow-hidden group">
+<div class="absolute -right-6 -top-6 w-32 h-32 bg-primary/5 rounded-full blur-2xl group-hover:bg-primary/10 transition-colors"></div>
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="sync_alt" data-weight="fill">sync_alt</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-highest text-primary text-xs font-semibold flex items-center gap-1">
+                                Today
+                            </span>
+</div>
+<div>
+<p class="font-body-sm text-body-sm text-secondary mb-1">Total Pergerakan Stok</p>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">142</h3>
+</div>
+</div>
+<!-- Card 3: Alert Widget -->
+<div class="glass-card rounded-xl p-6 bg-gradient-to-br from-error-container/30 to-transparent border-error-container/50 flex flex-col justify-center">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-10 h-10 rounded-full bg-error-container text-on-error-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" data-icon="warning" data-weight="fill">warning</span>
+</div>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold">Low Stock Alert</h4>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-center bg-surface/50 rounded-md p-2 text-sm border border-outline-variant/30">
+<span class="font-body-sm text-body-sm text-on-surface">Minyak Goreng</span>
+<span class="text-error font-bold text-xs">3 L</span>
+</div>
+<div class="flex justify-between items-center bg-surface/50 rounded-md p-2 text-sm border border-outline-variant/30">
+<span class="font-body-sm text-body-sm text-on-surface">Gula Pasir</span>
+<span class="text-error font-bold text-xs">1.5 kg</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Feature: Bar Chart -->
+<div class="glass-card rounded-xl p-6 md:p-8">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Grafik Sisa Stok Saat Ini</h3>
+<p class="font-body-sm text-body-sm text-secondary mt-1">Real-time inventory levels across primary ingredients.</p>
+</div>
+<div class="hidden sm:flex gap-2">
+<span class="flex items-center gap-2 font-label-sm text-label-sm text-secondary">
+<span class="w-3 h-3 rounded-sm bg-primary-fixed-dim"></span> Safe Level
+                            </span>
+<span class="flex items-center gap-2 font-label-sm text-label-sm text-secondary">
+<span class="w-3 h-3 rounded-sm bg-error-container"></span> Reorder Level
+                            </span>
+</div>
+</div>
+<div class="relative h-64 md:h-80 w-full mt-4 flex items-end justify-between px-2 sm:px-8 border-b border-outline-variant/50 pb-2">
+<!-- Y-Axis Grid Lines (Absolute) -->
+<div class="absolute inset-0 flex flex-col justify-between pointer-events-none pb-2 z-0">
+<div class="border-b border-outline-variant/20 w-full h-0"></div>
+<div class="border-b border-outline-variant/20 w-full h-0"></div>
+<div class="border-b border-outline-variant/20 w-full h-0"></div>
+<div class="border-b border-outline-variant/20 w-full h-0"></div>
+</div>
+<!-- Y-Axis Labels (Absolute Left) -->
+<div class="absolute left-0 top-0 bottom-8 flex flex-col justify-between text-xs text-secondary pointer-events-none z-10 -ml-2 sm:-ml-4 h-full">
+<span>100%</span>
+<span>75%</span>
+<span>50%</span>
+<span>25%</span>
+<span></span>
+</div>
+<!-- Chart Bars -->
+<div class="flex justify-around items-end w-full h-full z-10 relative px-4 gap-2 sm:gap-4">
+<!-- Lele -->
+<div class="group relative flex flex-col items-center justify-end h-full w-full max-w-[48px]">
+<div class="absolute -top-10 opacity-0 group-hover:opacity-100 transition-opacity bg-inverse-surface text-inverse-on-surface text-xs py-1 px-2 rounded whitespace-nowrap shadow-md pointer-events-none z-20">
+                                    85% (120 ekor)
+                                </div>
+<div class="w-full bg-surface-container rounded-t-md overflow-hidden h-[85%] relative bar-wrapper">
+<div class="absolute bottom-0 w-full bar-chart-bar" data-target="100%" style="height: 0%;"></div>
+</div>
+<span class="mt-3 font-label-sm text-label-sm text-secondary truncate w-full text-center group-hover:text-primary transition-colors">Lele</span>
+</div>
+<!-- Ayam -->
+<div class="group relative flex flex-col items-center justify-end h-full w-full max-w-[48px]">
+<div class="absolute -top-10 opacity-0 group-hover:opacity-100 transition-opacity bg-inverse-surface text-inverse-on-surface text-xs py-1 px-2 rounded whitespace-nowrap shadow-md pointer-events-none z-20">
+                                    60% (45 potong)
+                                </div>
+<div class="w-full bg-surface-container rounded-t-md overflow-hidden h-[60%] relative bar-wrapper">
+<div class="absolute bottom-0 w-full bar-chart-bar" data-target="100%" style="height: 0%;"></div>
+</div>
+<span class="mt-3 font-label-sm text-label-sm text-secondary truncate w-full text-center group-hover:text-primary transition-colors">Ayam</span>
+</div>
+<!-- Sambal -->
+<div class="group relative flex flex-col items-center justify-end h-full w-full max-w-[48px]">
+<div class="absolute -top-10 opacity-0 group-hover:opacity-100 transition-opacity bg-inverse-surface text-inverse-on-surface text-xs py-1 px-2 rounded whitespace-nowrap shadow-md pointer-events-none z-20">
+                                    90% (5 kg)
+                                </div>
+<div class="w-full bg-surface-container rounded-t-md overflow-hidden h-[90%] relative bar-wrapper">
+<div class="absolute bottom-0 w-full bar-chart-bar" data-target="100%" style="height: 0%;"></div>
+</div>
+<span class="mt-3 font-label-sm text-label-sm text-secondary truncate w-full text-center group-hover:text-primary transition-colors">Sambal</span>
+</div>
+<!-- Beras -->
+<div class="group relative flex flex-col items-center justify-end h-full w-full max-w-[48px]">
+<div class="absolute -top-10 opacity-0 group-hover:opacity-100 transition-opacity bg-error text-on-error text-xs py-1 px-2 rounded whitespace-nowrap shadow-md pointer-events-none z-20">
+                                    15% (10 kg)
+                                </div>
+<div class="w-full bg-surface-container rounded-t-md overflow-hidden h-[15%] relative bar-wrapper">
+<div class="absolute bottom-0 w-full bar-chart-bar" data-target="100%" style="height: 0%; background: var(--tw-colors-error-container);"></div>
+</div>
+<span class="mt-3 font-label-sm text-label-sm text-secondary truncate w-full text-center group-hover:text-primary transition-colors">Beras</span>
+</div>
+<!-- Bumbu -->
+<div class="group relative flex flex-col items-center justify-end h-full w-full max-w-[48px] hidden sm:flex">
+<div class="absolute -top-10 opacity-0 group-hover:opacity-100 transition-opacity bg-inverse-surface text-inverse-on-surface text-xs py-1 px-2 rounded whitespace-nowrap shadow-md pointer-events-none z-20">
+                                    45% (3 kg)
+                                </div>
+<div class="w-full bg-surface-container rounded-t-md overflow-hidden h-[45%] relative bar-wrapper">
+<div class="absolute bottom-0 w-full bar-chart-bar" data-target="100%" style="height: 0%;"></div>
+</div>
+<span class="mt-3 font-label-sm text-label-sm text-secondary truncate w-full text-center group-hover:text-primary transition-colors">Bumbu</span>
+</div>
+<!-- Sayur -->
+<div class="group relative flex flex-col items-center justify-end h-full w-full max-w-[48px] hidden sm:flex">
+<div class="absolute -top-10 opacity-0 group-hover:opacity-100 transition-opacity bg-inverse-surface text-inverse-on-surface text-xs py-1 px-2 rounded whitespace-nowrap shadow-md pointer-events-none z-20">
+                                    70% (15 ikat)
+                                </div>
+<div class="w-full bg-surface-container rounded-t-md overflow-hidden h-[70%] relative bar-wrapper">
+<div class="absolute bottom-0 w-full bar-chart-bar" data-target="100%" style="height: 0%;"></div>
+</div>
+<span class="mt-3 font-label-sm text-label-sm text-secondary truncate w-full text-center group-hover:text-primary transition-colors">Sayur</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Content Area (Placeholder for list or detailed view) -->
+<div class="mt-8 pt-8 border-t border-outline-variant/30 flex justify-center opacity-50">
+<p class="font-body-sm text-body-sm text-secondary flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">more_horiz</span>
+                        End of dashboard summary
+                     </p>
+</div>
+</div>
+</div>
+</main>
+<script>
+        // Set current date
+        const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString('id-ID', dateOptions);
+
+        // Animate bar chart on load
+        window.addEventListener('DOMContentLoaded', (event) => {
+            setTimeout(() => {
+                const bars = document.querySelectorAll('.bar-chart-bar');
+                bars.forEach(bar => {
+                    const target = bar.getAttribute('data-target');
+                    bar.style.height = target;
+                });
+            }, 100);
+        });
+    </script>
+</body></html>

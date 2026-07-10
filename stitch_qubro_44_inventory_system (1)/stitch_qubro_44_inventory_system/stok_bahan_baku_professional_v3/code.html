@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pecel Lele Qubro 44 - Stok Bahan Baku</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Outfit:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed-dim": "#8bd6b6",
+                      "inverse-primary": "#8bd6b6",
+                      "on-primary-container": "#8bd6b7",
+                      "surface-container-highest": "#d8e3fb",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed-dim": "#b9c7df",
+                      "primary-container": "#065f46",
+                      "on-secondary-fixed": "#0d1c2e",
+                      "tertiary-fixed-dim": "#c4c7c9",
+                      "surface-tint": "#1b6b51",
+                      "inverse-on-surface": "#ecf1ff",
+                      "primary-fixed": "#a6f2d1",
+                      "on-surface": "#111c2d",
+                      "on-background": "#111c2d",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-low": "#f0f3ff",
+                      "on-error": "#ffffff",
+                      "secondary": "#515f74",
+                      "error-container": "#ffdad6",
+                      "error": "#ba1a1a",
+                      "surface-bright": "#f9f9ff",
+                      "surface-container": "#e7eeff",
+                      "surface": "#f9f9ff",
+                      "surface-variant": "#d8e3fb",
+                      "inverse-surface": "#263143",
+                      "on-tertiary-fixed": "#191c1e",
+                      "secondary-container": "#d5e3fc",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-container": "#c5c8ca",
+                      "surface-dim": "#cfdaf2",
+                      "outline": "#6f7973",
+                      "tertiary-fixed": "#e0e3e5",
+                      "tertiary-container": "#505456",
+                      "on-primary-fixed-variant": "#00513b",
+                      "primary": "#004532",
+                      "tertiary": "#393d3f",
+                      "outline-variant": "#bec9c2",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-high": "#dee8ff",
+                      "background": "#f9f9ff",
+                      "on-surface-variant": "#3f4944",
+                      "on-primary": "#ffffff",
+                      "on-secondary-container": "#57657a",
+                      "on-primary-fixed": "#002116",
+                      "secondary-fixed": "#d5e3fc",
+                      "on-secondary-fixed-variant": "#3a485b",
+                      "on-tertiary-fixed-variant": "#444749"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1440px",
+                      "margin-mobile": "16px",
+                      "margin-desktop": "40px",
+                      "gutter": "24px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Outfit"
+                      ],
+                      "headline-md": [
+                              "Outfit"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Outfit"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Outfit"
+                      ]
+              },
+              "fontSize": {
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "14px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        
+        .ambient-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+        
+        .table-row-hover:hover {
+            background-color: rgba(236, 253, 245, 0.5);
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-fade-in-up {
+            animation: fadeInUp 0.4s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="hidden md:flex bg-surface-container-lowest/90 dark:bg-surface-dim/90 backdrop-blur-md font-body-sm text-body-sm docked full-width top-0 border-b border-outline-variant/40 dark:border-outline/40 shadow-sm transition-colors flex justify-between items-center ml-[280px] px-8 py-4 w-[calc(100%-280px)] fixed z-50">
+<div class="flex items-center gap-4">
+<div class="font-headline-md text-headline-md font-semibold text-on-surface">Pecel Lele Qubro 44</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border border-outline-variant/60 rounded-full focus:border-primary focus:ring-1 focus:ring-primary w-[320px] text-body-sm font-body-sm placeholder:text-secondary transition-all" placeholder="Search..." type="text"/>
+</div>
+<div class="flex items-center gap-4 text-secondary">
+<button class="hover:text-primary transition-colors flex items-center justify-center"><span class="material-symbols-outlined">notifications</span></button>
+<button class="hover:text-primary transition-colors flex items-center justify-center"><span class="material-symbols-outlined">calendar_today</span></button>
+</div>
+</div>
+</header>
+<!-- SideNavBar -->
+<aside class="hidden md:flex bg-surface-container-lowest dark:bg-inverse-surface font-body-md text-body-md fixed left-0 top-0 h-full w-[280px] border-r border-outline-variant/40 dark:border-outline/40 shadow-sm flex flex-col h-full py-8 px-6 z-40">
+<div class="flex items-center gap-4 mb-10">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-sm">Q44</div>
+<div>
+<h1 class="font-headline-md text-lg font-semibold text-primary dark:text-inverse-primary leading-tight">Pecel Lele <br/> Qubro 44</h1>
+<p class="text-label-sm font-label-sm text-secondary mt-0.5">Inventory Management</p>
+</div>
+</div>
+<nav class="flex-1 flex flex-col gap-1">
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-secondary dark:text-on-secondary-fixed-variant hover:bg-secondary-container/30 transition-all duration-200 ease-in-out font-medium" href="#">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-primary dark:text-primary-fixed-dim font-semibold bg-primary-container/10 transition-all duration-200 ease-in-out relative" href="#">
+<div class="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-8 bg-primary rounded-r-full"></div>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">inventory_2</span>
+<span>Stok Bahan Baku</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-secondary dark:text-on-secondary-fixed-variant hover:bg-secondary-container/30 transition-all duration-200 ease-in-out font-medium" href="#">
+<span class="material-symbols-outlined text-[20px]">history</span>
+<span>Riwayat Pergerakan</span>
+</a>
+</nav>
+<div class="mt-auto border-t border-outline-variant/40 pt-4 flex flex-col gap-1">
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-secondary dark:text-on-secondary-fixed-variant hover:bg-secondary-container/30 transition-all duration-200 ease-in-out font-medium" href="#">
+<span class="material-symbols-outlined text-[20px]">account_circle</span>
+<span>Admin Profile</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-secondary dark:text-on-secondary-fixed-variant hover:bg-secondary-container/30 transition-all duration-200 ease-in-out font-medium" href="#">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="md:ml-[280px] pt-28 px-4 md:px-10 pb-12">
+<!-- Header Section -->
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 gap-4">
+<div>
+<h2 class="font-headline-lg text-3xl font-semibold text-on-background tracking-tight">Stok Bahan Baku</h2>
+<p class="font-body-md text-body-md text-secondary mt-2">Manage and monitor raw material inventory.</p>
+</div>
+<button class="bg-primary hover:bg-primary-container hover:scale-[1.02] active:scale-95 transform transition-all duration-200 text-on-primary font-label-md text-sm font-semibold px-6 py-2.5 rounded-lg flex items-center gap-2 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                Tambah Jenis Bahan
+            </button>
+</div>
+<!-- Data Table Card -->
+<div class="glass-card rounded-xl ambient-shadow overflow-hidden animate-fade-in-up opacity-0 border border-outline-variant/40 bg-surface-container-lowest">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low/50 border-b border-outline-variant/60">
+<th class="py-4 px-6 font-label-md text-xs uppercase tracking-wider text-secondary w-[15%]">ID</th>
+<th class="py-4 px-6 font-label-md text-xs uppercase tracking-wider text-secondary w-[25%]">Nama Bahan</th>
+<th class="py-4 px-6 font-label-md text-xs uppercase tracking-wider text-secondary w-[15%]">Sisa Stok</th>
+<th class="py-4 px-6 font-label-md text-xs uppercase tracking-wider text-secondary w-[15%]">Satuan</th>
+<th class="py-4 px-6 font-label-md text-xs uppercase tracking-wider text-secondary w-[20%]">Aksi Inventory</th>
+<th class="py-4 px-6 font-label-md text-xs uppercase tracking-wider text-secondary text-right w-[10%]">Pengaturan</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-sm divide-y divide-outline-variant/40">
+<!-- Row 1 (Warning) -->
+<tr class="table-row-hover transition-colors duration-150 group">
+<td class="py-4 px-6 text-secondary font-medium">RM-001</td>
+<td class="py-4 px-6 font-semibold text-on-background">Lele Segar</td>
+<td class="py-4 px-6">
+<div class="flex items-center gap-2">
+<span class="text-error font-bold text-base">8</span>
+<span class="material-symbols-outlined text-error text-[18px]">warning</span>
+</div>
+</td>
+<td class="py-4 px-6 text-secondary font-medium">kg</td>
+<td class="py-4 px-6">
+<div class="flex gap-2">
+<button class="px-3 py-1.5 rounded-md text-[11px] uppercase tracking-wide font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition-colors duration-200">IN (Masuk)</button>
+<button class="px-3 py-1.5 rounded-md text-[11px] uppercase tracking-wide font-bold bg-amber-50 text-amber-700 border border-amber-200 hover:bg-amber-100 transition-colors duration-200">OUT (Keluar)</button>
+</div>
+</td>
+<td class="py-4 px-6 text-right">
+<div class="flex justify-end gap-3 text-secondary opacity-70 group-hover:opacity-100 transition-opacity">
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="table-row-hover transition-colors duration-150 group">
+<td class="py-4 px-6 text-secondary font-medium">RM-002</td>
+<td class="py-4 px-6 font-semibold text-on-background">Ayam Potong</td>
+<td class="py-4 px-6 text-on-background font-medium text-base">15</td>
+<td class="py-4 px-6 text-secondary font-medium">kg</td>
+<td class="py-4 px-6">
+<div class="flex gap-2">
+<button class="px-3 py-1.5 rounded-md text-[11px] uppercase tracking-wide font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition-colors duration-200">IN (Masuk)</button>
+<button class="px-3 py-1.5 rounded-md text-[11px] uppercase tracking-wide font-bold bg-amber-50 text-amber-700 border border-amber-200 hover:bg-amber-100 transition-colors duration-200">OUT (Keluar)</button>
+</div>
+</td>
+<td class="py-4 px-6 text-right">
+<div class="flex justify-end gap-3 text-secondary opacity-70 group-hover:opacity-100 transition-opacity">
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="table-row-hover transition-colors duration-150 group border-b-0">
+<td class="py-4 px-6 text-secondary font-medium">RM-003</td>
+<td class="py-4 px-6 font-semibold text-on-background">Beras Putih</td>
+<td class="py-4 px-6 text-on-background font-medium text-base">45</td>
+<td class="py-4 px-6 text-secondary font-medium">kg</td>
+<td class="py-4 px-6">
+<div class="flex gap-2">
+<button class="px-3 py-1.5 rounded-md text-[11px] uppercase tracking-wide font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition-colors duration-200">IN (Masuk)</button>
+<button class="px-3 py-1.5 rounded-md text-[11px] uppercase tracking-wide font-bold bg-amber-50 text-amber-700 border border-amber-200 hover:bg-amber-100 transition-colors duration-200">OUT (Keluar)</button>
+</div>
+</td>
+<td class="py-4 px-6 text-right">
+<div class="flex justify-end gap-3 text-secondary opacity-70 group-hover:opacity-100 transition-opacity">
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="hover:text-error transition-colors"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-6 py-4 border-t border-outline-variant/40 bg-surface-container-lowest flex items-center justify-between">
+<span class="font-body-sm text-sm text-secondary">Showing 1 to 3 of 3 entries</span>
+<div class="flex gap-1.5">
+<button class="w-8 h-8 flex items-center justify-center rounded-md border border-outline-variant/60 text-secondary hover:bg-surface-container-low transition-colors"><span class="material-symbols-outlined text-[18px]">chevron_left</span></button>
+<button class="w-8 h-8 flex items-center justify-center rounded-md bg-primary text-on-primary font-semibold text-sm shadow-sm">1</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-md border border-outline-variant/60 text-secondary hover:bg-surface-container-low transition-colors disabled:opacity-50"><span class="material-symbols-outlined text-[18px]">chevron_right</span></button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

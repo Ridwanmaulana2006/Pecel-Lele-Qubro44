@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Pecel Lele Qubro 44</title>
+    <!-- Modern Fonts: Inter and Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+    <div class="split-layout">
+        <!-- Sisi Kiri: Gambar Makanan / Brand -->
+        <div class="split-image">
+            <div class="image-overlay">
+                <div class="overlay-content">
+                    <span class="badge">Sistem Inventori</span>
+                    <h1>Kelola Stok Tanpa Ribet</h1>
+                    <p>Pantau bahan baku, manajemen masuk keluar barang, dan riwayat gudang Pecel Lele Qubro 44 secara aktual.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Sisi Kanan: Form Login Minimalis -->
+        <div class="split-form">
+            <div class="form-container">
+                <div class="logo-wrapper">
+                    <!-- Ikon simpel -->
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                </div>
+                
+                <div class="header-text">
+                    <h2>Selamat Datang</h2>
+                    <p>Silakan masuk ke akun panel admin Anda</p>
+                </div>
+                
+                <form id="loginForm" class="modern-form">
+                    <div class="input-field">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" required autocomplete="off" placeholder="contoh: admin">
+                    </div>
+                    
+                    <div class="input-field">
+                        <div class="password-label">
+                            <label for="password">Kata Sandi</label>
+                        </div>
+                        <input type="password" id="password" required autocomplete="off" placeholder="••••••••">
+                    </div>
+                    
+                    <button type="submit" class="btn-solid">
+                        <span>Masuk ke Panel</span>
+                        <div class="spinner"></div>
+                    </button>
+                </form>
+                
+                <div class="form-footer">
+                    <p>Qubro 44 Inventory System &copy; 2026</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = document.querySelector('.btn-solid');
+            btn.classList.add('is-loading');
+            
+            const user = document.getElementById('username').value;
+            const pass = document.getElementById('password').value;
+            
+            const validUser = localStorage.getItem('admin_username') || 'admin';
+            const validPass = localStorage.getItem('admin_password') || 'admin123';
+            
+            setTimeout(() => {
+                if(user === validUser && pass === validPass) {
+                    localStorage.setItem('isLoggedIn', 'true');
+                    document.body.style.opacity = '0';
+                    setTimeout(() => {
+                        window.location.href = 'dashboard.html';
+                    }, 300);
+                } else {
+                    btn.classList.remove('is-loading');
+                    btn.classList.add('error-shake');
+                    setTimeout(() => btn.classList.remove('error-shake'), 400);
+                    
+                    const inputs = document.querySelectorAll('.input-field input');
+                    inputs.forEach(input => input.classList.add('error-border'));
+                    setTimeout(() => inputs.forEach(input => input.classList.remove('error-border')), 2000);
+                }
+            }, 800);
+        });
+    </script>
+</body>
+</html>
